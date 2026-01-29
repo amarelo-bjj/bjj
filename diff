@@ -1,1 +1,132 @@
 index.html
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jiu-Jitsu | Treine com Excelência</title>
+
+  <!-- Google Tag (GA4) -->
+  <!-- SUBSTITUA G-XXXXXXXXXX PELO SEU ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Meta Pixel (Facebook) -->
+  <!-- SUBSTITUA 000000000000000 PELO SEU ID -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '000000000000000');
+    fbq('track', 'PageView');
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #1c1c1c);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+    }
+    .cta {
+      background: #c62828;
+      color: #fff;
+      padding: 15px 35px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      display: inline-block;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #c62828;
+      margin-bottom: 20px;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Academia de Jiu-Jitsu</h1>
+  <p>Formando atletas, fortalecendo pessoas e criando campeões dentro e fora do tatame</p>
+  <a class="cta" href="#contato">Agende sua Aula Experimental Gratuita</a>
+</header>
+
+<section>
+  <h2>Por que treinar na nossa academia?</h2>
+  <ul>
+    <li>✔ Professores qualificados e experientes</li>
+    <li>✔ Turmas para iniciantes, intermediários e avançados</li>
+    <li>✔ Ambiente familiar, seguro e disciplinado</li>
+    <li>✔ Desenvolvimento físico, mental e social</li>
+    <li>✔ Treinos para crianças, jovens e adultos</li>
+  </ul>
+</section>
+
+<section id="contato">
+  <h2>Matricule-se agora</h2>
+  <p>Quer conhecer nossa estrutura e metodologia? Fale conosco no WhatsApp e agende sua aula experimental gratuita.</p>
+</section>
+
+<footer>
+  <p>© 2026 Academia de Jiu-Jitsu • Todos os direitos reservados</p>
+</footer>
+
+<!-- BOTÃO WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/5599999999999" target="_blank">
+  WhatsApp
+</a>
+
+</body>
+</html>
+
